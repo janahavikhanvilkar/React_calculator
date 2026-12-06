@@ -1,7 +1,7 @@
 # 🧮 Interactive React Calculator
 
 A clean, pastel-themed interactive calculator built with **React** and **Vite**. Designed with modular components, clear state management via React `useState` hooks, and pure arithmetic logic without `eval()`.
-
+🔗 Live demo:https://janahavikhanvilkar.github.io/React_calculator/
 ---
 
 ## ✨ Features
